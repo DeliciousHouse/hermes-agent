@@ -1,0 +1,27 @@
+name: hermes-urgency-engine
+title: Hermes Urgency Engine
+repo: https://github.com/DeliciousHouse/hermes-urgency-engine
+sha: 4b61d1ab19621989dbd0755a2fc2996e9a2e2763
+version: "0.1.1"
+description: Track deadlines, forecast risk, and verify work evidence in the active Hermes profile.
+maintainer: DeliciousHouse
+tier: community
+category: automation
+requires_hermes: ">=0.23.2"
+docs_url: https://github.com/DeliciousHouse/hermes-urgency-engine/blob/4b61d1ab19621989dbd0755a2fc2996e9a2e2763/README.md
+screenshots:
+  - https://raw.githubusercontent.com/DeliciousHouse/hermes-urgency-engine/4b61d1ab19621989dbd0755a2fc2996e9a2e2763/docs/images/scope-1280.png
+  - https://raw.githubusercontent.com/DeliciousHouse/hermes-urgency-engine/4b61d1ab19621989dbd0755a2fc2996e9a2e2763/docs/images/scope-390.png
+capabilities:
+  provides_tools:
+    - urgency_query
+  provides_hooks:
+    - pre_llm_call
+    - on_session_end
+    - on_session_reset
+    - post_tool_call
+    - kanban_task_claimed
+    - kanban_task_completed
+    - kanban_task_blocked
+  provides_middleware: []
+  requires_env: []
